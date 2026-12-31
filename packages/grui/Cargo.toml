@@ -23,7 +23,7 @@ next_tuple = "0.1.0"
 reactive_graph = { version = "0.2.13", features = ["effects"] }
 similar = "3.1.1"
 strum = { version = "0.27.2", features = ["derive"] }
-typed-builder = "0.23.2"
+typed-builder = "0.24.1"
 
 serde = { version = "1.0.228", features = ["derive"], optional = true }
 serde_json = { version = "1.0.149", optional = true }
